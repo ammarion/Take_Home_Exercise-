@@ -1,8 +1,7 @@
 # Adobe Security – Take-Home Exercise
 
 **Role target:** Product Security Engineer – Edge / WAF Focus
-**Estimated Effort:** Approximately **16 focused hours** (this may vary based on individual experience)
-**Deadline:** Submit within **120 hours** (5 days) of receiving the repo invite
+**Deadline:** Submit within **120 hours** (5 days) of receiving the repo invite.
 
 ---
 
